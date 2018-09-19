@@ -1,0 +1,19 @@
+https://www.1keydata.com/sql/advanced.html
+----------------------------------------------------------------------------------------------
+SQL ADVANCED   
+In this section, we discuss the following SQL keywords and concepts:
+
+SQL UNION
+SQL UNION ALL
+SQL Inline View
+SQL INTERSECT
+SQL MINUS
+SQL LIMIT
+SQL TOP
+SQL Subquery
+SQL EXISTS
+SQL CASE
+SQL DECODE
+SQL AUTO INCREMENT
+SQL IDENTITY
+SQL SEQUENCE and NEXTVAL
