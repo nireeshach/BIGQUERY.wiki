@@ -1,0 +1,1 @@
+percentile_DISC and percentile_CNT give the median of the column in bigquery. if we use group by in query it throws error. we should add DISTINCT in query
