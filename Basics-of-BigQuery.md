@@ -12,4 +12,4 @@ df = gbq.read_gbq(
     project_id="sandbox-211511",
     private_key="/home/sds-04/nireesha/Bigquery_LIDD/sandbox-211511-b48afd6f7b25.json",
     dialect="standard",
-
+)
